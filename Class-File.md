@@ -1,3 +1,7 @@
+###  Minor - Major version
+A Java class file holds the Java bytecode for a Java class that can be executed on a Java virtual machine (VM). Encoded at the beginning of a class file is a major and minor version number of the class file format that is used in it. This major.minor number indicates which Java VM can execute this class file. The class file format is typically changed with a new release of Java.
+**major version: 54 = Java 10**
+
 ```
 javap -v -p target/classes/pbouda/bytecode/PrintInspection.class
 Classfile /Users/pbouda/IdeaProjects/bytecode-inspection/target/classes/pbouda/bytecode/PrintInspection.class
